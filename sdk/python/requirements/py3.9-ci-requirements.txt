@@ -113,7 +113,7 @@ docker==5.0.3
     # via
     #   feast (setup.py)
     #   testcontainers
-docutils==0.17.1
+docutils==0.23.1
     # via
     #   sphinx
     #   sphinx-rtd-theme
